@@ -72,3 +72,7 @@ npm test
 测试结果、没验证的、待决定的见 [交付报告](reports/delivery.md)。
 
 腾讯代码的 MIT 声明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+
+## 许可
+
+MIT，见 [LICENSE](LICENSE)。第三方代码的声明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。

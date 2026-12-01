@@ -2,6 +2,7 @@
   "name": "@pa-imgateway/weixin",
   "version": "0.1.0",
   "type": "module",
+  "license": "MIT",
   "engines": { "node": ">=24.9.0", "dsh": ">=0.2.2-rc.5 <0.3.0" },
   "exports": { ".": "./src/index.ts", "./plugin": "./src/plugin.ts" },
   "bin": { "pa-weixin": "./bin/pa-weixin.ts" },
